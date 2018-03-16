@@ -1,6 +1,6 @@
 Welcome to the adminic-toolbar wiki!
 
-![Mobile screenshot](https://github.com/jakubhnilicka/adminic-toolbar/wiki/adminic-toolbar-banner.png)
+![Mobile screenshot](https://github.com/jakubhnilicka/adminic-toolbar/wiki/images/adminic-toolbar-banner.png)
 
 * [About](https://github.com/jakubhnilicka/adminic-toolbar/wiki/About)
 * [How to add TAB](https://github.com/jakubhnilicka/adminic-toolbar/wiki/How-to-add-TAB)
